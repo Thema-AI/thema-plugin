@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "thema": {
+      "type": "http",
+      "url": "https://production.mcp.thema.ai/"
+    }
+  }
+}

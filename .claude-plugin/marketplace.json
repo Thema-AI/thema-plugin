@@ -1,0 +1,15 @@
+{
+  "name": "thema",
+  "owner": {
+    "name": "Thema",
+    "url": "https://thema.ai"
+  },
+  "description": "The market intelligence layer for AI agents.",
+  "plugins": [
+    {
+      "name": "thema",
+      "source": "./",
+      "description": "The market intelligence layer for AI agents: set your mandate, screen markets, find targets and add-ons, and assess companies."
+    }
+  ]
+}

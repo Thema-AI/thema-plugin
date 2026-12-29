@@ -1,0 +1,11 @@
+{
+  "name": "thema",
+  "version": "0.8.3",
+  "description": "The market intelligence layer for AI agents: set your mandate, screen markets, find targets and add-ons, and assess companies.",
+  "author": {
+    "name": "Thema"
+  },
+  "homepage": "https://thema.ai",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://thema.ai/privacy-policy"
+}
