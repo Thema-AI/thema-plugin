@@ -7,5 +7,7 @@
   },
   "homepage": "https://thema.ai",
   "license": "Apache-2.0",
-  "privacyPolicyUrl": "https://thema.ai/privacy-policy"
+  "privacyPolicyUrl": "https://thema.ai/privacy-policy",
+  "documentationUrl": "https://thema.ai/claude",
+  "termsOfServiceUrl": "https://thema.ai/terms-and-conditions"
 }
