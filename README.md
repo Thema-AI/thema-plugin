@@ -28,7 +28,7 @@ We keep your data for the length of your agreement and delete it within 30 days 
 
 ## Support
 
-Email hello@thema.ai, or security@thema.ai for security and privacy concerns.
+Email support@thema.ai, or security@thema.ai for security and privacy concerns.
 
 ## License
 
