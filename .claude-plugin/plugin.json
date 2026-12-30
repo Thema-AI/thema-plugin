@@ -1,12 +1,13 @@
 {
   "name": "thema",
-  "version": "0.8.4",
+  "version": "0.8.5",
   "description": "The market intelligence layer for AI agents: set your mandate, screen markets, find targets and add-ons, and assess companies.",
   "author": {
     "name": "Thema"
   },
   "homepage": "https://thema.ai",
   "license": "Apache-2.0",
+  "keywords": ["market intelligence", "market mapping", "investment research", "private markets", "private equity", "private capital", "venture capital", "deal sourcing", "add-on acquisitions", "comparables", "M&A"],
   "privacyPolicyUrl": "https://thema.ai/privacy-policy",
   "documentationUrl": "https://thema.ai/claude",
   "termsOfServiceUrl": "https://thema.ai/terms-and-conditions"
