@@ -20,6 +20,6 @@ A Thema tool that is switched off doesn't appear in your tool list. Before the f
 - **Charts and visual tables:** create_chart, visualize_categories, visualize_companies, visualize_exits, visualize_funding_rounds, visualize_investors, visualize_market
 - **Deleting:** delete_market, delete_shortlist
 
-If anything required or needed is off, tell the user in plain words what it stops, without tool names. Ask them to open Thema in their connector settings, switch its tools on and set all except the delete tools to "Always allow", because scheduled runs stop at every approval prompt. If everything is on but an approval prompt still appears, give the same advice in one line. Offer "I've turned them on" (recommended), then check again, or "Carry on without them", then list what's off in step 5.
+If anything required or needed is off, tell the user in plain words what it stops, without tool names. Ask them to open Thema in their connector settings and switch its tools on. Offer "I've turned them on" (recommended), then check again, or "Carry on without them", then list what's off in step 5.
 
 Check the data sources chosen in step 3 the same way, and call any without search or read tools "not usable".

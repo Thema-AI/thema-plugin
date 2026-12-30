@@ -16,7 +16,7 @@ You need a Thema account. To get one, book a demo at https://thema.ai. Install t
 
 ## Data we store
 
-Thema receives the requests Claude makes to it. It stores your name, work email, and saved mandates, markets and shortlists, along with usage logs. We use this to provide and support the service. We also analyse requests and results to improve it, but never use personal data for this. We never use any of it to train models.
+Thema receives the requests Claude makes to it. It stores your name, work email, and saved mandates, markets and shortlists, along with usage logs. We use this only to provide and support the service. We never use any of it to train models.
 
 ## Data from other sources
 
